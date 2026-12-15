@@ -9,12 +9,9 @@ const CONFIG = {
   whatsapp: "+94759094992",
   // Example: "+94751234567"
 
-<<<<<<< HEAD
-  linkedin: "https://www.linkedin.com/in/mohamed-najath-09182b339?utm_source=share_via&utm_content=profile&utm_medium=member_android",
-=======
   linkedin:
     "https://www.linkedin.com/in/mohamed-najath-09182b339?utm_source=share_via&utm_content=profile&utm_medium=member_android",
->>>>>>> 35bc96a (add meta description and title)
+
   // Example: "https://www.linkedin.com/in/najath/"
 
   github: "https://github.com/mhdnajath",

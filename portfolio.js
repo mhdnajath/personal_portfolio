@@ -33,7 +33,7 @@ const CONFIG = {
     research: "",
     // Example: "https://github.com/your-username/research-system"
 
-    portfolio: "",
+    portfolio: "https://github.com/mhdnajath/personal_portfolio",
     // Example: "https://github.com/your-username/portfolio"
   },
 };
